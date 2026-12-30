@@ -1,0 +1,84 @@
+points:
+  lanternFork: [8.5, -2.1]
+  stallFork: [8.5, 2.3]
+  stall: [8.5, 5.81]
+  lamp: [8.5, 0.85]
+  flowerBed: [2.4, 2.3]
+  fountain: [2.4, -2.1]
+  southCorner: [8.5, -6.25]
+  pond: [2.4, -6.25]
+  meadow: [-4, -6.25]
+  fireflies: [-10.59, -6.25]
+  pawPrints: [-4, -2.1]
+  junction: [-4, 2.3]
+  northBank: [-4, 6.4]
+  westBank: [-9.9, 2.3]
+  porch: [-9.9, 6.4]
+  dog: [-5.28, -2.38]
+  glow: [-8.67, -5.26]
+
+lines:
+  takeBell: "먼치 방울 챙겨야지!"
+  takeBall: "강아지 공이 여기까지 굴러왔네"
+  takePlank: "다리 놓을 판자도 챙기고!"
+  followLight: "저 불빛 따라가자!"
+  light: "이제 길이 보인다!"
+  reply: "딸랑! 저쪽에서 대답했어!"
+  hearBell: "어? 먼치 방울 소리!"
+  followBell: "먼치가 이리로 갔나?"
+  eyes: "저기 반짝이는 거… 먼치 눈인가?"
+  glow: "어라, 또 빛이 보여!"
+  spicy: "어디서 매콤한 냄새가…"
+  stall: "저기 아직 떡볶이 한다!"
+  sound: "방금 저기서 소리가…"
+  lamp: "깜깜해… 가로등은 어디지?"
+  ears: "저 덤불에 회색 귀가 보여!"
+  call: "딸랑딸랑! 먼치야!"
+  bark: "앗, 강아지가 방울 소리에!"
+  toss: "자, 공 받아!"
+  fetch: "잡아 봐!"
+  emerge: "먼치야, 이제 나와도 돼"
+  groom: "가만있어, 빗어 줄게"
+  follow: "이제 같이 가자!"
+  seeKey: "열쇠가 있는 쪽으로!"
+  placePlank: "이쪽에 다리를 놓자!"
+  seePlank: "저기 널빤지가 있어!"
+  build: "하나, 둘, 셋!"
+  sightHome: "집이다!"
+  unlock: "찰칵!"
+
+results:
+  fireflies:
+    speech: "아, 반딧불이였네…"
+    title: "반딧불이를 따라갔어요"
+    hint: "먼치 방울은 딸랑딸랑 소리가 나는데…"
+    hintWithBell: "방울만 찾았네… 먼치가 대답하는 소리를 들어야지!"
+  late:
+    speech: "떡볶이 하나 주세요!"
+    title: "야식 먹느라 밤이 샜어요"
+    hint: "먼치야, 방울 소리 한 번만 들려줘!"
+    hintWithBell: "떡볶이 냄새에 방울 소리도 잊었네…"
+  dark:
+    speech: "발밑이 안 보여!"
+    title: "불빛을 찾아 헤매요"
+    hint: "도깨비불이 조금만 더 환하게 비춰 주면 좋을 텐데…"
+  bark:
+    speech: "먼치가 놀라서 숨었어…"
+    title: "멍멍 소리에 먼치가 달아났어요"
+    hint: "저 강아지, 공만 보면 쫓아가던데…"
+  burrs:
+    speech: "가시가 잔뜩 붙었네!"
+    title: "먼치가 움직이질 못해요"
+    hint: "빗으로 살살 빗으면 가시가 빠질 거야"
+  broken:
+    speech: "먼치야, 뛰면 위험해!"
+    title: "다리가 끊어졌어요"
+    hint: "튼튼한 널빤지만 있으면 건널 수 있겠어"
+  locked:
+    speech: "열쇠 어디 갔지?"
+    title: "현관문이 잠겨 있어요"
+    hint: "주머니가 비었네… 집 열쇠를 두고 왔어!"
+  clear:
+    speech: "다녀왔어!"
+    title: "집 도착!"
+    hint: "먼치야, 오늘은 꼭 붙어서 자자"

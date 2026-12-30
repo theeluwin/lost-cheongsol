@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <g class="tail-base">
+    <path class="tail" fill="#252535" d="M72 99Q102 104 100 79C99 63 116 63 115 80Q114 114 72 112Z"/>
+  </g>
+  <g class="hind" opacity="0">
+    <path class="leg" fill="#252535" d="M57 84H72L70 111C71 119 51 119 53 111L57 106Z"/>
+    <path class="leg" fill="#302f40" d="M75 80H90L88 111C89 119 70 119 70 112L75 106Z"/>
+  </g>
+  <g class="torso">
+    <path fill="#343342" d="M32 57L74 52Q78 64 88 77C96 87 95 107 83 112C74 115 61 115 55 114L37 113Q29 100 31 83L32 57Z"/>
+    <path fill="#292938" d="M32 57L74 52L78 64C57 67 58 92 75 100L69 114H39Q29 99 31 82Z"/>
+  </g>
+  <g fill="#343342">
+    <path class="paw" d="M38 82L51 81L50 111C52 119 31 119 31 112Q31 108 36 106Z"/>
+    <path class="paw" d="M55 82L68 80L68 108C72 120 50 120 50 113Q50 108 55 107Z"/>
+  </g>
+  <g class="head">
+    <path fill="#333443" d="M13 42L15 13Q16 8 20 11L39 24Q50 21 60 24L79 9Q83 6 84 12L86 39Q94 50 87 64Q78 78 51 78Q22 78 14 65Q7 56 13 42Z"/>
+    <path fill="#282937" d="M79 9Q83 6 84 12L86 39Q94 50 87 64Q78 78 51 78Q29 78 18 70C58 81 83 60 77 32Z"/>
+    <g class="face">
+      <ellipse class="eye" fill="#ffce66" cx="30" cy="53" rx="5" ry="6.5"/>
+      <ellipse class="eye" fill="#ffce66" cx="59" cy="53" rx="5" ry="6.5"/>
+      <path class="smile" opacity="0" d="M24 54Q30 46 36 54M53 54Q59 46 65 54" stroke="#ffce66" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

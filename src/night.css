@@ -1,0 +1,47 @@
+/* Leave the porch, lamps and stall lit independently of the travelling flame. */
+#screen[data-scene="home"] [data-prop="night-shade"]{
+ aspect-ratio:100/71;
+ filter:brightness(.49) saturate(1.26);
+ mask-image:radial-gradient(ellipse 15% 15% at 35% 21%,transparent 25%,#000 99%),
+  radial-gradient(ellipse 11% 16% at 81% 42%,transparent 23%,#000 100%),
+  radial-gradient(ellipse 7% 12% at 79% 64%,transparent 21%,#000),
+  radial-gradient(ellipse 8% 9% at 17% 53%,transparent 23%,#000);
+ mask-composite:intersect
+}
+#screen[data-scene="home"] #wisp{
+ width:2.8cqw;left:1.45cqw;bottom:2.69cqw;transition:transform .32s ease-out;
+ animation:drift-wisp 1.31s ease-in-out infinite alternate,blue-fire .57s ease-in-out infinite alternate
+}
+#wisp.aside{transform:translate(136%,12%)}
+#screen[data-scene="home"] #hero:has(#wisp.aside):before{translate:2.2cqw 0}
+#screen[data-scene="home"] #points .slot[data-item="flame"] img{
+ animation:drop .19s ease,blue-fire .57s ease-in-out infinite alternate
+}
+#screen[data-scene="home"] #hero:has(#wisp:not([hidden])):before{
+ content:"";position:absolute;left:1.6cqw;top:-.48cqw;width:17cqw;height:11cqw;transform:translate(-50%,-50%);
+ background:radial-gradient(ellipse,#beffff66 0%,#75dbff41 35%,#5c91ff00 71%);
+ transition:translate .32s ease-out;animation:pool-light .73s ease-in-out infinite alternate
+}
+#screen[data-scene="home"] .item[data-item="flame"]:not(.used) img{filter:drop-shadow(0 0 4px #41ddff88)}
+#screen[data-scene="home"] [data-prop="munchi"]:before,
+#screen[data-scene="home"] [data-prop="dog"]:before{
+ content:"";position:absolute;top:78%;left:12%;height:21%;width:76%;background:#161e3959;
+ border-radius:50%;z-index:-1
+}
+#screen[data-scene="home"] [data-prop="munchi"] img{
+ transform-origin:50% 87%;animation:peek-breathe 1.4s ease-in-out infinite alternate
+}
+#screen[data-scene="home"] [data-prop="fireflies"] circle{
+ animation:fireflies 2.45s ease-in-out infinite alternate
+}
+#screen[data-scene="home"] [data-prop="fireflies"] circle:nth-child(even){animation-delay:-1.2s}
+#screen[data-scene="home"] [data-prop="fireflies"] circle:nth-child(3n){animation-delay:-2.05s}
+@keyframes blue-fire{
+ 0%,100%{filter:drop-shadow(0 0 .075cqw #edffff) drop-shadow(0 0 .28cqw #55ecff) drop-shadow(0 0 .6cqw #3d76ff)}
+ 28%{filter:drop-shadow(0 -.035cqw .11cqw #edffff) drop-shadow(0 .06cqw .46cqw #55ecff) drop-shadow(0 0 .75cqw #4e88ff)}
+ 64%{filter:drop-shadow(0 0 .07cqw white) drop-shadow(0 -.075cqw .34cqw #8dfbff) drop-shadow(0 0 .88cqw #668cff)}
+}
+@keyframes fireflies{0%{transform:translate(1px,6px);opacity:.41}58%{opacity:1}100%{transform:translate(-4px,-8px);opacity:.8}}
+@keyframes pool-light{from{opacity:.75}to{opacity:1}}
+@keyframes drift-wisp{to{translate:-.2cqw -.55cqw;rotate:6deg}}
+@keyframes peek-breathe{to{scale:1.012 .971}}

@@ -1,0 +1,69 @@
+points:
+  blockedStart: [9.75, -5.3]
+  lawn: [5.8, -5.3]
+  marketFork: [5.8, -1]
+  bookSearch: [9.2, -1]
+  market: [9.22, -1]
+  cafeFork: [0, -5.3]
+  cafe: [-8.22, -5.3]
+  wind: [0, -1]
+  paperChase: [-5.56, -1]
+  gateFork: [0, 3.9]
+  portrait: [4.32, 3.9]
+  statue: [5.62, 5.49]
+  gate: [-3.29, 3.9]
+  reader: [-4.2, 3.04]
+  inside: [-5.89, 3.9]
+  returns: [-8.48, 3.9]
+  dropBox: [-9.44, 4.03]
+
+lines:
+  search: "헌책 장터에 두고 왔나?"
+  seeBook: "어, 내 책이다!"
+  due: "오늘 안에 반납해야 해!"
+  firstEdition: "절판된 책이 저기 있네?"
+  marketClosed: "헌책 장터 쪽은 못 가네"
+  freeTable: "카페에 자리 났다!"
+  cafeClosed: "카페 쪽은 공사 중이네"
+  scatter: "쉘리! 내 세미나 쪽지!"
+  clipTooLate: "지금 클립을 찾으면 뭐해…"
+  saved: "클립 덕에 살았다!"
+  seeCardAtStatue: "조각상 쪽에 내 학생증!"
+  findCard: "학생증… 조각상에 뒀나?"
+  portrait: "저 책이랑 한 장만!"
+  haveCard: "학생증 찍고 들어가자!"
+  seeCard: "앗, 저기 학생증!"
+  gate: "삑! 열렸다!"
+  returnBook: "반납함에 쏙!"
+
+results:
+  blocked:
+    speech: "여긴 못 지나가겠네"
+    title: "안전콘에 막혔어요"
+    hint: "안전콘은 내가 한눈팔 때 쓰면 딱이겠어"
+  search:
+    speech: "이건 전공 책이잖아…"
+    title: "헌책 더미를 뒤지다 늦었어요"
+    hint: "반납할 책은 표지만 봐도 알아볼 텐데…"
+    speechWithBook: "아, 여기 있었네!"
+  picnic:
+    speech: "이거 초판 맞아요?"
+    title: "헌책 구경에 빠졌어요"
+    hint: "절판본은 못 참지… 차라리 안전콘이라도 있었으면!"
+  cafe:
+    speech: "아아 한 잔이요!"
+    title: "카페에 자리를 잡았어요"
+    hint: "안전콘이 있었으면 커피도 참았을 텐데…"
+  paper:
+    speech: "한 장이 더 있었는데…"
+    title: "쪽지를 쫓아 샛길로 샜어요"
+    hint: "클립 하나면 쪽지가 안 날아갈 텐데…"
+  lost:
+    speech: "김치!"
+    title: "책 조각상과 사진을 찍었어요"
+    hint: "사진 찍을 때가 아닌데… 내 학생증 어디 갔지?"
+    hintWithCard: "아차, 찍으려던 건 학생증이었지…"
+  clear:
+    speech: "반납했위!"
+    title: "도서관 도착!"
+    hint: "연체는 하루 차이로 피했다!"

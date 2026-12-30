@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- Projected at the same elevation and azimuth as the quay. Rubber face
+       centred on (64,98), plate 86 x 56, two concentric turned collars. -->
+  <path fill="#643344" d="M20.7 92.9 87.3 112.5 107.3 87.3V95.2L87.3 120.5 20.7 100.8Z"/>
+  <path fill="#402e43" d="M87.3 112.5 107.3 87.3V95.2L87.3 120.5Z"/>
+  <path fill="#bd4947" d="M13.1 79.8 37.5 49 114.9 71.9V86.1L90.5 116.9 13.1 94Z"/>
+  <path fill="#8f3544" d="M90.5 102.6 114.9 71.9V86.1L90.5 116.9Z"/>
+  <path fill="#f68263" d="M13.1 79.8 37.5 49 114.9 71.9 90.5 102.6Z"/>
+  <path fill="#cb7945" d="M41 71.9H87V75.8A23 14 0 0 1 41 75.8Z"/>
+  <ellipse cx="64" cy="71.9" rx="23" ry="14" fill="#ffbe5f"/>
+  <path fill="#d75045" d="M45 70Q52 55 48 41H80Q76 55 83 70A19 11.6 0 0 1 45 70Z"/>
+  <path fill="#a13640" d="M70 81Q67 60 68 47L80 41Q76 55 83 70A19 11.6 0 0 1 70 81Z"/>
+  <path fill="#ac3c45" d="M37 26H91V33A27 16.5 0 0 1 37 33Z"/>
+  <path fill="#dc5147" d="M37 26H73V48.5A27 16.5 0 0 1 37 33Z"/>
+  <ellipse fill="#f3725a" cx="64" cy="26" rx="27" ry="16.5"/>
+  <path transform="matrix(.9 .265 -.435 .549 64 26)" fill="#ffe3a3" d="M0 -16 5 -5 17 -5 7 3 10 15 0 8 -10 15 -7 3 -17 -5 -5 -5Z"/>
+</svg>

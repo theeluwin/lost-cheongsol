@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+ <style>
+  @keyframes lick{from{transform:skewX(-3deg) scaleY(.92)}to{transform:skewX(3deg) scaleY(1.015)}}
+  @keyframes flick{from{transform:translateY(7px);opacity:.8}to{transform:translate(4px,-8px);opacity:.16}}
+  @media(prefers-reduced-motion:no-preference){
+   .tip{transform-origin:64px 108px;animation:lick .46s ease-in-out infinite alternate}
+   .heart{transform-origin:64px 108px;animation:lick .32s ease-in-out infinite alternate-reverse}
+   .wisp{animation:flick .77s ease-in-out infinite alternate}
+  }
+ </style>
+ <path class="tip" fill="#506be8" d="M63 113C24 112 11 76 30 43C29 54 34 58 38 56C39 36 64 28 55 5C88 21 89 45 84 56C92 55 99 44 98 35C120 68 109 111 63 113Z"/>
+ <path class="heart" fill="#44dbff" d="M61 109Q24 95 44 61Q45 74 53 70C50 51 74 47 69 23C88 47 72 57 77 70Q88 69 95 53C108 83 86 108 61 109"/>
+ <path fill="#e8fffb" d="M62 59C66 76 91 85 73 101C56 114 30 91 62 59"/>
+ <g class="wisp" fill="#93efff"><path d="M90 34Q82 26 92 16Q98 29 90 34M36 41Q27 32 39 22Q45 38 36 41"/></g>
+</svg>

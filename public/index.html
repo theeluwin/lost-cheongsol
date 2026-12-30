@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#aedbdb">
+<title>청솔아, 어디 가?</title>
+<meta name="description" content="여섯 장소를 오가는 청솔이의 하루. 길에 물건을 놓아 청솔이를 목적지로 안내해 주세요.">
+<link rel="icon" href="cat.svg">
+<link rel="preload" href="type.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="intro.webp" as="image">
+<style>
+html{background:#aedbdb}
+#loading{position:fixed;z-index:100;background:#aedbdb;inset:0;display:grid;place-items:center}
+#loading[hidden],#intro[hidden]{display:none}
+#loading:not(.error) button{display:none}
+#loading:not(.error):before{content:"";border:5px solid #ffffff91;border-top-color:#d94d60;width:36px;height:36px;border-radius:50%;animation:spin .78s linear infinite!important}
+@keyframes spin{to{transform:rotate(1turn)}}
+#screen[inert]{visibility:hidden}
+</style>
+<link rel="stylesheet" href="game.css">
+<script defer src="game.js" onerror="document.getElementById('loading').className='error'"></script>
+</head><body>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+<symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 5.8Q5 1 9.2 3.5L20 10q3.5 2 0 4L9.2 20.5Q5 23 5 18.2Z"/></symbol>
+<symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 5Q9 2 13 4T21 4V14Q17 16 13 14T5 15Z" fill="currentColor"/></symbol>
+<symbol id="i-stop" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2" fill="currentColor"/></symbol>
+<symbol id="i-repeat" viewBox="0 0 24 24"><path d="M4 4v6h6M4.2 10a8.4 8.4 0 1 1 1.2 7"/></symbol>
+<symbol id="i-center" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7.5"/><circle cx="12" cy="12" r="2" fill="currentColor"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path stroke-width="1.4" fill="currentColor" d="M2.5 10.9 11 3.5q1-.85 2 0l8.5 7.4h-2V20a1 1 0 0 1-1 1h-4.3v-7H9.8v7H5.5a1 1 0 0 1-1-1v-9.1z"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 15v2"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+</svg>
+<audio id="subway" preload="auto" loop data-src="Subway.mp3"></audio>
+<div id="loading" role="status" aria-label="불러오는 중"><button class="plain" onclick="location.reload()">다시 불러오기</button></div>
+<section id="intro" aria-label="시작 화면" hidden>
+  <h1><span class="name">청솔아,</span> <span>어디 가?</span><svg viewBox="0 0 38 34" class="spark" aria-hidden="true"><path fill="#ffcd59" stroke="#fff" stroke-width="3" d="M17 1Q20 14 32 17Q20 19 17 32Q14 20 2 17Q14 14 17 1Z"/></svg></h1>
+ <div id="garden">
+  <div id="waves" aria-hidden="true"></div>
+  <img src="intro.webp" alt="" draggable="false">
+  <div id="walker">
+   <div class="shade"></div>
+   <canvas id="portrait" aria-label="청솔"></canvas>
+   <span id="thought">어디 가지?</span>
+  </div>
+ </div>
+ <button id="start" class="primary"><svg aria-hidden="true"><use href="#i-play"/></svg>시작</button>
+ <footer id="credits">
+  <span><b>제작</b> theeluwin</span>
+  <span>
+   <b>BGM</b>
+   <a href="https://www.youtube.com/watch?v=1i1WyL0eNBg" target="_blank" rel="noopener noreferrer" title="YouTube에서 듣기">theeluwin - Subway</a>
+  </span>
+ </footer>
+</section>
+<main id="screen" aria-label="청솔아, 어디 가?" inert>
+<section id="area" aria-label="캠퍼스" aria-description="드래그 또는 방향키로 이동합니다. 마우스 휠이나 두 손가락으로 확대할 수 있습니다.">
+ <div id="board">
+  <div id="ripples" aria-hidden="true"></div>
+  <div id="land"></div>
+  <div id="goal"><svg><use href="#i-flag"/></svg><span id="flag">연구실</span></div>
+  <div id="tracks" aria-hidden="true"></div>
+  <div id="points"></div>
+  <div id="spray"><canvas id="water" width="284" height="284" aria-label="스프링클러"></canvas></div>
+  <div id="hero">
+   <div id="ellipse"></div>
+   <img src="flame.svg" id="wisp" alt="" hidden>
+   <canvas id="avatar" width="420" height="500" aria-label="청솔"></canvas>
+  </div>
+  <div id="speech"><span id="bubble" aria-live="polite">배고파…</span></div>
+ </div>
+</section>
+<header>
+ <button id="home" aria-label="홈 화면으로" title="홈 화면으로"><svg aria-hidden="true"><use href="#i-home"/></svg></button>
+ <button id="mission" aria-haspopup="dialog" aria-controls="picker" title="장소 선택"><span>연구실 가는 길</span><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+</header>
+<section id="hud" aria-label="조작">
+  <div id="inventory" aria-label="아이템">
+   <button class="item"><span></span></button>
+  </div>
+ <button class="primary" id="play"><svg aria-hidden="true"><use href="#i-play"/></svg><span>출발</span></button>
+</section>
+<button class="plain" id="center" hidden title="현재 위치로" aria-label="현재 위치로"><svg><use href="#i-center"/></svg></button>
+<div id="ghost" hidden></div>
+</main>
+<dialog id="picker" aria-labelledby="pickName">
+ <div class="pickHead"><h2 id="pickName">장소 선택</h2><button id="cancel" autofocus aria-label="닫기"><svg viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div>
+ <div id="places"></div>
+</dialog>
+<dialog id="result" aria-labelledby="ending" aria-describedby="why">
+ <img id="goodnight" src="munchi.svg" alt="" hidden>
+ <h2 id="ending"></h2>
+ <p id="why"></p>
+ <div id="actions">
+  <button id="again" class="primary" autofocus><svg><use href="#i-repeat"/></svg><span>다시 배치</span></button>
+  <button id="next" class="primary" hidden><svg aria-hidden="true"><use href="#i-flag"/></svg><span>다음 장소로</span></button>
+ </div>
+</dialog>
+</body></html>

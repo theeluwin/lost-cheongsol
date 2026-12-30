@@ -1,0 +1,19 @@
+# Totals include every subset of the inventory. Branches partition the clears.
+campus:
+  branches: {lab: 1}
+  outcomes: {store: 81, wet: 27, rest: 5, distraction: 21, nap: 1, clear: 1}
+library:
+  outcomes: {search: 7096, blocked: 2699, cafe: 1678, paper: 219, lost: 36, clear: 18, picnic: 839}
+  branches: {cafeLane: 12, picnicLane: 6}
+studio:
+  outcomes: {busk: 143851, piano: 19044, feet: 5034, truck: 768, spill: 216, clear: 108}
+  branches: {flowerLane: 36, parkLane: 72}
+festival:
+  outcomes: {picnic: 12419103, guest: 1670734, toy: 168912, dead: 8164, unplugged: 4060, cord: 1122, clear: 308, market: 36260}
+  branches: {west: 224, east: 84}
+harbor:
+  outcomes: {noCoin: 8529545, gulls: 519727, fare: 519727, noStamp: 52250, boat: 8974, fish: 5070, burnt: 1079, clear: 445}
+  branches: {direct: 184, coast: 120, pier: 141}
+home:
+  outcomes: {dark: 11194099, fireflies: 1332277, late: 1242275, bark: 390270, burrs: 128880, broken: 15558, locked: 3780, clear: 1524}
+  branches: {north: 870, west: 654}

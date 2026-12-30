@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<g id="sneaker">
+ <path d="M34 62 36 34Q39 25 44 26L57 29 69 23C77 19 86 41 97 48L113 56Q124 63 121 75L111 82Q68 84 37 72Z" fill="#3b5773"/>
+ <path d="M34 62 36 34Q39 25 44 26L57 29 69 23C77 19 86 41 97 48L113 56Q124 63 121 70L113 76Q70 79 34 66Z" fill="#fff4d3"/>
+ <path d="M35 57 36 34Q39 25 44 26L57 29 69 23C77 19 86 41 97 48L111 56Q119 60 116 65L110 69Q73 71 35 57Z" fill="#ee755e"/>
+ <path d="M35 57 36 35Q47 43 52 60ZM67 34 79 30 95 48 82 54Z" fill="#c84f53"/>
+ <path d="M42 32Q46 26 58 29L69 25 68 34Q58 43 42 32" fill="#474969"/>
+ <path d="M89 65Q92 54 102 51L113 55Q126 62 119 67L111 70Q100 70 89 65Z" fill="#ffc367"/>
+ <path fill="none" stroke="#fff8e6" stroke-width="5" stroke-linecap="round" d="m67 43 13-6M74 49 86 43M82 55 94 49"/>
+ <path fill="#ffde8d" d="m47 51 12-4 9 13-11-4Z"/>
+</g>
+<use href="#sneaker" x="-27" y="30"/>
+</svg>

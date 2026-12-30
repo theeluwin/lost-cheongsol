@@ -1,0 +1,101 @@
+# Slot numbers start at zero. Each change moves ONE item of the first
+# solution to a new slot, exchanging the two items if the slot is occupied.
+campus:
+  solutions:
+    lab: {snack: 0, umbrella: 1, cat: 4}
+  endings:
+    store: {}
+    distraction: {cat: 2}
+    wet: {snack: 0}
+    rest: {snack: 0, umbrella: 1}
+    nap: {snack: 0, umbrella: 1, cat: 3}
+  changes:
+    - [cat, 2, distraction]
+    - [cat, 3, nap]
+    - [umbrella, 3, wet]
+
+library:
+  solutions:
+    picnicLane: {book: 1, cone: 2, clip: 3, card: 10}
+    cafeLane: {book: 4, cone: 5, clip: 6, card: 8}
+  endings:
+    search: {}
+    blocked: {cone: 0}
+    picnic: {book: 1}
+    cafe: {book: 4}
+    paper: {book: 4, cone: 5}
+    lost: {book: 1, cone: 2, clip: 3}
+  changes:
+    - [book, 4, cafe]
+    - [cone, 5, picnic]
+    - [clip, 7, paper]
+    - [card, 9, lost]
+
+studio:
+  solutions:
+    parkLane: {phones: 1, tape: 6, shoes: 7, pizza: 10, towel: 11}
+    flowerLane: {phones: 1, tape: 4, shoes: 5, pizza: 10, towel: 11}
+  endings:
+    busk: {}
+    piano: {phones: 1, tape: 3}
+    feet: {phones: 1, tape: 4}
+    truck: {phones: 1, tape: 6, shoes: 7}
+    spill: {phones: 1, tape: 6, shoes: 7, pizza: 10}
+  changes:
+    - [phones, 2, busk]
+    - [tape, 3, piano]
+    - [pizza, 9, truck]
+
+festival:
+  solutions:
+    west: {mic: 0, band: 2, sign: 4, battery: 6, gaffer: 14, cable: 15}
+    east: {mic: 1, battery: 8, band: 9, sign: 10, cable: 14, gaffer: 15}
+  endings:
+    picnic: {}
+    guest: {mic: 0, band: 3}
+    toy: {mic: 0, band: 2}
+    dead: {mic: 0, band: 2, sign: 4}
+    market: {mic: 1, battery: 8, band: 9}
+    unplugged: {mic: 1, battery: 8, band: 9, sign: 10}
+    cord: {mic: 1, battery: 8, band: 9, sign: 10, cable: 14}
+  changes:
+    - [band, 3, guest]
+    - [sign, 5, toy]
+    - [battery, 8, dead]
+
+harbor:
+  solutions:
+    direct: {coin: 0, ticket: 2, stamp: 5, fan: 7, phone: 8, tongs: 15}
+    coast: {coin: 0, ticket: 2, stamp: 5, fan: 7, phone: 10, tongs: 15}
+    pier: {coin: 1, ticket: 9, stamp: 5, phone: 11, fan: 13, tongs: 15}
+  endings:
+    noCoin: {}
+    fare: {coin: 1}
+    gulls: {coin: 0}
+    noStamp: {coin: 0, ticket: 2}
+    boat: {coin: 0, ticket: 2, stamp: 5}
+    fish: {coin: 0, ticket: 2, stamp: 5, phone: 8}
+    burnt: {coin: 0, ticket: 2, stamp: 5, fan: 7, phone: 8}
+  changes:
+    - [ticket, 3, gulls]
+    - [phone, 14, boat]
+    - [fan, 14, fish]
+
+home:
+  solutions:
+    north: {flame: 1, bell: 2, brush: 11, ball: 9, plank: 13, key: 15}
+    west: {flame: 3, bell: 8, brush: 12, ball: 10, plank: 14, key: 16}
+  endings:
+    dark: {}
+    late: {flame: 0}
+    fireflies: {flame: 5}
+    bark: {flame: 1, bell: 2}
+    burrs: {flame: 1, bell: 2, ball: 9}
+    broken: {flame: 1, bell: 2, brush: 11, ball: 9}
+    locked: {flame: 1, bell: 2, brush: 11, ball: 9, plank: 13}
+  changes:
+    - [flame, 4, dark]
+    - [bell, 7, late]
+    - [ball, 4, bark]
+    - [brush, 12, burrs]
+    - [plank, 14, locked]

@@ -1,0 +1,50 @@
+name: 축제 무대 가는 길
+goal: 축제 무대
+flag: [10.48, 7.48, 3.89]
+width: 35.6
+color: '#e2b3a9'
+start: [-12.47, -5.6]
+line: 마이크랑 출연자 팔찌는?
+
+items:
+  mic: {label: 마이크, pickup: 놓칠 뻔했네!}
+  sign: {label: 화살표, foot: 64}
+  battery: {label: 건전지, pickup: 새 건전지 두 개!}
+  gaffer: {label: 테이프, pickup: 테이프도 챙기고}
+  band: {label: 팔찌, pickup: 팔찌 찼다!}
+  cable: {label: 전선, pickup: 전원선 찾았다!}
+
+slots:
+  - {place: 풍선 가게 쪽, p: [-7.6, -3.08], arrow: up}  # 0
+  - {place: 소풍길 입구, p: [-4.44, -5.6]}  # 1
+  - {place: 서쪽 출입구 앞, p: [-7.6, 1.09], arrow: up}  # 2
+  - {place: 풍선 가게 앞, p: [-10.22, -0.65], arrow: left}  # 3
+  - {place: 무대 뒤편 길, p: [-4.44, 5]}  # 4
+  - {place: 인형 뽑기 앞, p: [-10.22, 5], arrow: left}  # 5
+  - {place: 음향 부스 옆, p: [-1.25, 2.16], arrow: down}  # 6
+  - {place: 가랜드 아래, p: [2.05, 5]}  # 7
+  - {place: 음향 부스 입구, p: [-1.25, -3.08], arrow: up}  # 8
+  - {place: 야시장 입구, p: [2.05, -0.65]}  # 9
+  - {place: 동쪽 출입구 앞, p: [5.3, 1.09], arrow: up}  # 10
+  - {place: 팝콘 가게 앞, p: [8.18, -0.65]}  # 11
+  - {place: 빨간 돗자리 옆, p: [2.05, -5.6]}  # 12
+  - {place: 무대 뒤 사거리, p: backstageJunction}  # 13
+  - {place: 무대 계단 가는 길, p: [5.3, 5]}  # 14
+  - {place: 앰프 전원 단자, p: [7.93, 5]}  # 15
+  - {place: 축제 입구, p: [-10.25, -5.6]}  # 16
+
+signals:
+  mic:
+    entrance: [0, 1]
+    balloonFork: [2, 3]
+    soundFork: [9]
+  sign:
+    arcadeFork: [4, 5]
+    popcornFork: [10, 11]
+  battery:
+    picnicFork: [8, 12]
+    backstageJunction: [6, 7]
+  band:
+    entrance: [0, 1]
+    balloonFork: [2, 3]
+    soundFork: [9]

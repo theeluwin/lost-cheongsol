@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+ <!-- Two planks stacked on the road, parallel to the scene's X axis. -->
+ <g transform="translate(64 85)">
+  <path fill="#a65b38" d="M-59 -2 36 26 36 40 -59 12Z"/>
+  <path fill="#7f4935" d="M36 26 59 -2 59 12 36 40Z"/>
+  <path fill="#f8b361" d="M-59 -2 -36 -30 59 -2 36 26Z"/>
+  <path fill="#c37540" d="M-59 -21 36 7 36 21 -59 -7Z"/>
+  <path fill="#9d5735" d="M36 7 59 -21 59 -7 36 21Z"/>
+  <path fill="#ffda92" d="M-59 -21 -36 -49 59 -21 36 7Z"/>
+  <path fill="#df994d" d="M-39 -23 -37 -26 13 -11 11 -8ZM-10 -32 -8 -35 44 -20 42 -17ZM2 -20 4 -23 37 -13 35 -10Z"/>
+  <path fill="#7f4935" d="M-48 -11 -46 -14 -17 -5 -20 -3Z"/>
+ </g>
+</svg>

@@ -1,0 +1,6 @@
+node_modules/
+__pycache__/
+art/*.png
+*.blend1
+dist/
+.DS_Store

@@ -1,0 +1,36 @@
+width: 33
+name: 연습실 가는 길
+goal: 연습실
+flag: [4.45, 4.29, 4.15]
+color: '#c3d9e0'
+start: [-11.57, 3.55]
+line: 버스킹 소리… 내 헤드폰은?
+
+items:
+  pizza: {label: 피자, pickup: 한 조각이면 든든해!}
+  tape: {label: 카세트, pickup: 여기에 녹음해 놨지!}
+  phones: {label: 헤드폰, pickup: 헤드폰 끼고 집중!, foot: 108}
+  towel: {label: 수건, pickup: 수건 챙겼다}
+  shoes: {label: 운동화, pickup: 끈 단단히 묶고!}
+
+slots:
+  - {place: 예술관 앞, p: [-9.26, 3.55]}  # 0
+  - {place: 공연장 옆 샛길, p: [-6.8, 1.42]}  # 1
+  - {place: 버스킹 무대 앞, p: [-3.66, 3.55]}  # 2
+  - {place: 건반 정원 앞, p: [-9.17, -0.75]}  # 3
+  - {place: 꽃길 입구, p: [-6.8, -3.15]}  # 4
+  - {place: 꽃길 아스팔트 앞, p: [-4.81, -5.45]}  # 5
+  - {place: 공원 입구, p: [-4.17, -0.75]}  # 6
+  - {place: 공원 아스팔트 앞, p: [-1.28, -0.75]}  # 7
+  - {place: 두 길이 만나는 곳, p: [1.96, -5.45]}  # 8
+  - {place: 햄버거 가게 앞, p: [7.53, -5.45]}  # 9
+  - {place: 연습실 쪽 샛길, p: [4.45, -3.08]}  # 10
+  - {place: 수건 선반 앞, p: [5.95, -0.75]}  # 11
+
+signals:
+  pizza:
+    burgerFork: [9, 10]
+  tape:
+    pianoFork: [3, 4, 6]
+  phones:
+    concertFork: [1, 2]

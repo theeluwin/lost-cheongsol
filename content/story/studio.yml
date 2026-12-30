@@ -1,0 +1,61 @@
+points:
+  concertFork: [-6.8, 3.55]
+  concert: [-2.33, 3.55]
+  pianoFork: [-6.8, -0.75]
+  piano: [-10.15, -0.75]
+  flowers: [-6.8, -5.45]
+  park: [-0.7, -0.75]
+  flowerAsphalt: [-3.7, -5.45]
+  parkAsphalt: [-0.7, -2.28]
+  meetingPoint: [-0.7, -5.45]
+  burgerFork: [4.45, -5.45]
+  burgerTruck: [10.86, -5.45]
+  towelFork: [4.45, -0.75]
+  towels: [6.22, -0.75]
+  spill: [4.45, 0.06]
+  studio: [4.45, 3.55]
+
+lines:
+  phonesAtConcert: "무대 앞에 내 헤드폰!"
+  intro: "어? 이 전주 아는데!"
+  seePhones: "내 헤드폰이다!"
+  tapeAtPiano: "저기 내 카세트!"
+  piano: "오늘은 피아노 쳐 볼까?"
+  playTape: "카세트 틀고 가자!"
+  tapeAtFlowers: "꽃길에 내 카세트!"
+  tapeAtPark: "공원에 내 카세트!"
+  shoes: "운동화 신고 가뿐하게!"
+  pizzaAtTruck: "피자가 저기 있네!"
+  burger: "저 냄새는… 햄버거!"
+  seePizza: "저쪽에 피자다!"
+  coffee: "커피가 쏟아졌네… 수건!"
+  wipe: "싹 닦고 가자!"
+  myPart: "벌써 내 파트잖아!"
+  beat: "이 박자지!"
+
+results:
+  busk:
+    speech: "한 곡만 듣고 갈게!"
+    title: "버스킹에 빠졌어요"
+    hint: "헤드폰만 쓰면 딴 노래는 안 들릴 텐데…"
+  piano:
+    speech: "도, 레, 미…"
+    title: "건반 정원에서 연습 중이에요"
+    hint: "피아노 칠 때가 아니지. 카세트 틀고 춤 연습해야지!"
+  feet:
+    speech: "앗 뜨거! 맨발로는 무리야!"
+    title: "아스팔트가 뜨거워요"
+    hint: "맨발은 너무 뜨거워. 운동화가 필요해!"
+  truck:
+    speech: "감자튀김도 주세요!"
+    title: "햄버거 가게에 줄을 섰어요"
+    hint: "배고파서 그랬어. 피자 한 조각이면 충분한데…"
+    speechWithPizza: "피자만 먹으려고 했는데…"
+  spill:
+    speech: "다 쓴 수건뿐이야…"
+    title: "수건 찾다가 늦었어요"
+    hint: "커피를 닦을 깨끗한 수건이 하나만 있으면…"
+  clear:
+    speech: "연습 시작!"
+    title: "연습실 도착!"
+    hint: "이번엔 한 번에 맞췄어!"

@@ -1,0 +1,26 @@
+width: 20.3
+name: 연구실 가는 길
+goal: 연구실
+flag: [3.48, 1.99, 4.24]
+color: '#aedbdb'
+start: [-6.74, -2.64]
+water: [-2.24, 0.28]
+line: 배고파…
+bench: [-5.72, 2.12]
+
+items:
+  snack: {label: 감자칩, foot: 112}
+  cat: {label: 고양이, foot: 115}
+  umbrella: {label: 우산, foot: 116}
+
+slots:
+  - {place: 첫 갈림길 전, p: [-4.64, -2.64]}  # 0
+  - {place: 물길 앞, p: [-2.24, -1.28]}  # 1
+  - {place: 매점 가는 길, p: [1.08, -2.64]}  # 2
+  - {place: 벤치 가는 길, p: [-4.53, 1.68]}  # 3
+  - {place: 연구실 가는 길, p: [0.45, 1.68]}  # 4
+
+signals:
+  cat:
+    storeFork: [1, 2]
+    benchFork: [3, 4]

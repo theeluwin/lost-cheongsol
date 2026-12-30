@@ -1,0 +1,32 @@
+width: 32
+name: 책 반납하는 길
+goal: 도서관
+flag: [-8, 5.34, 3.59]
+color: '#bbdcd2'
+start: [11.34, -5.3]
+line: 반납할 책 어디 뒀지?
+
+items:
+  book: {label: 책, pickup: 반납할 책 챙기고!, foot: 111}
+  card: {label: 학생증, pickup: 학생증 여기 있네}
+  cone: {label: 안전콘, foot: 106}
+  clip: {label: 클립, pickup: 쪽지는 클립으로 꽉!}
+
+slots:
+  - {place: 가로수길, p: [8.76, -5.3]}  # 0
+  - {place: 헌책 장터 샛길, p: [5.8, -3.13]}  # 1
+  - {place: 헌책 장터 앞, p: [8.07, -1]}  # 2
+  - {place: 화단 윗길, p: [2.94, -1]}  # 3
+  - {place: 화단 아랫길, p: [2.84, -5.3]}  # 4
+  - {place: 카페 쪽 길, p: [-3.02, -5.3]}  # 5
+  - {place: 카페 옆 샛길, p: [0, -3.14]}  # 6
+  - {place: 산울타리 앞, p: [-3.3, -1]}  # 7
+  - {place: 깃발 지나서, p: [0, 2.06]}  # 8
+  - {place: 책 조각상 앞, p: [3.12, 3.9]}  # 9
+  - {place: 출입구 앞, p: [-2.14, 3.9]}  # 10
+
+signals:
+  book:
+    lawn: [1, 4]
+  card:
+    gateFork: [9, 10]

@@ -1,0 +1,82 @@
+points:
+  entrance: [-7.6, -5.6]
+  balloonFork: [-7.6, -0.65]
+  balloonCart: [-11.58, 1.18]
+  balloons: [-11.58, -0.65]
+  westGate: [-7.6, 1.83]
+  westExit: [-7.6, 3.57]
+  arcadeFork: [-7.6, 5]
+  arcade: [-11.58, 5]
+  soundDesk: [-1.25, 1.72]
+  picnicFork: [-1.25, -5.6]
+  picnic: [5.23, -5.6]
+  soundFork: [-1.25, -0.65]
+  popcornFork: [5.3, -0.65]
+  market: [11.28, -0.65]
+  eastGate: [5.3, 1.83]
+  eastExit: [5.3, 3.57]
+  amp: [6.99, 5]
+  stage: [10.48, 5]
+  backstageJunction: [-1.25, 5]
+
+lines:
+  seeMic: "앗, 내 마이크다!"
+  seeBand: "출연자 팔찌다!"
+  batteryAtPicnic: "돗자리 옆에 건전지!"
+  apple: "어? 저기 사과 있다!"
+  passGate: "저 출연자예요!"
+  balloons: "나도 풍선 받을래!"
+  arrowToArcade: "화살표가 인형 쪽이네!"
+  bear: "저 곰 인형, 딱 한 번만…"
+  seeArrow: "바닥에 화살표다!"
+  batteryByDesk: "어, 저기 건전지!"
+  noPower: "마이크가 안 켜져…"
+  batteryByGarland: "건전지가 저기 있네!"
+  batteryAtBooth: "새 건전지다!"
+  booth: "음향 부스 쪽으로!"
+  arrowToMarket: "저쪽에 팝콘이 있대!"
+  popcorn: "어디서 팝콘 냄새가…"
+  followArrow: "화살표 따라가자!"
+  connect: "전원 연결!"
+  tape: "테이프로 고정!"
+  nameCalled: "내 이름 불렀다!"
+  check: "아 아, 원투쓰리!"
+
+results:
+  picnic:
+    speech: "사과 한 입만 먹고 갈게!"
+    title: "소풍에 합류했어요"
+    hint: "내 마이크랑 출연자 팔찌가 어디 갔지?"
+    hintWithMicAndBattery: "마이크는 켜졌는데… 출연자 팔찌는?"
+    hintWithBattery: "건전지만 들고 노래할 순 없잖아!"
+    hintWithGear: "마이크가 안 켜져… 새 건전지가 필요한데!"
+  guest:
+    speech: "분홍색으로 주세요!"
+    title: "풍선 고르는 중이에요"
+    hint: "손목이 허전하네. 출연자 팔찌는?"
+    hintWithBoth: "마이크랑 팔찌까지 다 챙겨 놓고 풍선에 홀렸네…"
+    hintWithBand: "팔찌는 찼는데… 마이크가 없잖아!"
+  toy:
+    speech: "한 판만 더!"
+    title: "인형 뽑기에 빠졌어요"
+    hint: "인형보다 먼저 눈에 띄는 화살표가 있으면 좋겠다"
+  dead:
+    speech: "여기도 다 썼대…"
+    title: "마이크가 켜지지 않아요"
+    hint: "새 건전지로 갈아 끼워야겠다"
+  market:
+    speech: "캐러멜로 주세요!"
+    title: "야시장에 도착했어요"
+    hint: "팝콘 냄새보다 화살표를 믿어야 했어…"
+  unplugged:
+    speech: "앰프가 꺼져 있어!"
+    title: "전원이 연결되지 않았어요"
+    hint: "양쪽 단자를 이을 전선이 필요한데…"
+  cord:
+    speech: "걸려서 넘어지겠어!"
+    title: "전선이 길을 가로질러요"
+    hint: "테이프로 바닥에 고정하자!"
+  clear:
+    speech: "다들 소리 질러!"
+    title: "축제 무대 도착!"
+    hint: "앙코르는 한 곡만 더!"

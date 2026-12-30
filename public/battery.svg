@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128">
+  <g id="cell">
+    <path fill="#414660" d="M21 35H61V104C61 119 21 119 21 104Z"/>
+    <path fill="#2a3149" d="M48 35H61V104Q61 111 48 114Z"/>
+    <path fill="#ed8140" d="M21 35A20 10 0 0 1 61 35V58C61 73 21 73 21 58Z"/>
+    <path fill="#cc5c31" d="M48 35H61V58Q61 65 48 68Z"/>
+    <ellipse fill="#ffb85a" cx="41" cy="35" rx="20" ry="10"/>
+    <path fill="#a1acb5" d="M33 27H49V34C49 40 33 40 33 34Z"/>
+    <ellipse fill="#e9e3d3" cx="41" cy="27" rx="8" ry="4"/>
+    <path d="M30 54L44 57M37 48V63M31 99L44 102" fill="none" stroke="#fff1d5" stroke-width="4"/>
+  </g>
+  <use xlink:href="#cell" x="45" y="-11"/>
+</svg>

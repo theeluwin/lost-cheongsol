@@ -1,0 +1,47 @@
+name: 회식 가는 길
+goal: 회식 장소
+flag: [5.6, 8.62, 4.09]
+width: 35.6
+color: '#719bb6'
+start: [-12.43, -3.25]
+line: 사진 찍고 식권 할인받자!
+
+items:
+  phone: {label: 휴대폰, pickup: 단톡방에 약도 왔다!}
+  ticket: {label: 식권, pickup: 고기 한 판 식권!}
+  tongs: {label: 집게, pickup: 오늘은 내가 굽는다!}
+  stamp: {label: 도장, pickup: 할인 도장!, foot: 98}
+  fan: {label: 부채, pickup: 부채도 있네?}
+  coin: {label: 동전, pickup: 사진 찍을 동전!, foot: 100}
+
+slots:
+  - {place: 갈매기 골목 입구, p: [-7.4, -1.05]}  # 0
+  - {place: 항구 산책로 입구, p: [-4.44, -3.25]}  # 1
+  - {place: 사진관 올라가는 길, p: [-7.4, 3.36]}  # 2
+  - {place: 갈매기 쉼터, p: [-10.34, 1.15]}  # 3
+  - {place: 네 컷 사진관 앞, p: [-10.34, 5.4]}  # 4
+  - {place: 가로등 옆, p: [-4.44, 5.4]}  # 5
+  - {place: 나무 상자 옆, p: [-4.44, 1.15]}  # 6
+  - {place: 사진관 옆 샛길, p: [-1.35, 3.35]}  # 7
+  - {place: 회식 장소로 가는 지름길, p: [2.11, 1.15]}  # 8
+  - {place: 선착장 갈림길, p: [-1.35, -1.05]}  # 9
+  - {place: 해안 도로, p: [2.11, -3.25]}  # 10
+  - {place: 구명환 옆, p: [-1.35, -5.68]}  # 11
+  - {place: 유람선 앞, p: [2.11, -7.53]}  # 12
+  - {place: 식당가 입구, p: [5.6, -1.05]}  # 13
+  - {place: 어묵 가게 앞, p: [8.74, 1.15]}  # 14
+  - {place: 돼지 간판 앞, p: [5.6, 3.66]}  # 15
+
+signals:
+  phone:
+    boothFork: [5]
+    shortcut: [8, 9]
+    coastFork: [10, 11]
+  ticket:
+    coastFork: [9]
+    gullFork: [2, 3]
+  stamp:
+    boothFork: [5]
+    gullFork: [6]
+  coin:
+    entrance: [0, 1]

@@ -1,0 +1,47 @@
+name: 집으로 가는 길
+goal: 집
+flag: [-9.9, 7.8, 3.52]
+color: '#203756'
+start: [12.02, -2.1]
+width: 35
+line: 먼치야, 어디 갔어?
+
+items:
+  key: {label: 열쇠, pickup: 집 열쇠 찾았다!, foot: 105}
+  bell: {label: 방울, pickup: 먼치가 좋아하는 방울!}
+  ball: {label: 공, pickup: 누구 공이지?}
+  flame: {label: 도깨비불, pickup: '도깨비불아, 앞장서!', foot: 111}
+  plank: {label: 널빤지, pickup: 다리 놓을 판자!, foot: 85}
+  brush: {label: 빗, pickup: 먼치 빗이네!}
+
+slots:
+  - {place: 가로등 아래, p: [10.47, -2.1]}  # 0
+  - {place: 포장마차 가는 길, p: [8.5, 0.1]}  # 1
+  - {place: 수련 연못 위, p: [5.55, 2.3]}  # 2
+  - {place: 분수대 위, p: [5.55, -2.1]}  # 3
+  - {place: 꽃밭 옆, p: [2.4, 0.1]}  # 4
+  - {place: 분수대 옆, p: [8.5, -4.2]}  # 5
+  - {place: 분수대 아래, p: [5.55, -6.25]}  # 6
+  - {place: 연못 사이, p: [2.4, -4.2]}  # 7
+  - {place: 꽃밭 아래, p: [-0.8, -2.1]}  # 8
+  - {place: 발자국이 있는 아랫길, p: [-4, -4.22]}  # 9
+  - {place: 강아지 집 앞 발자국, p: [-7.12, -2.1]}  # 10
+  - {place: 먼치가 숨은 덤불 위, p: [-0.8, 2.3]}  # 11
+  - {place: 먼치가 숨은 덤불 옆, p: [-4, -0.99]}  # 12
+  - {place: 위쪽 다리 앞 둑, p: [-4, 3.23]}  # 13
+  - {place: 왼쪽 다리 앞 둑, p: [-5.78, 2.3]}  # 14
+  - {place: 대문 오른쪽, p: [-7, 6.4]}  # 15
+  - {place: 대문 아래, p: [-9.9, 4.32]}  # 16
+
+signals:
+  bell:
+    lanternFork: [1, 3, 5]
+    stallFork: [2]
+    pond: [7]
+    fountain: [4, 8]
+  ball:
+    dog: [9, 10]
+  flame:
+    lanternFork: [1, 3, 5]
+  plank:
+    junction: [13, 14]

@@ -1,0 +1,10 @@
+#kitten{position:absolute;top:0;left:0;width:0;height:0;pointer-events:none;}
+/* Paw pivot at (64,115) in the 128-unit icon. The shadow stays at the ground pivot. */
+#kitten .body{position:absolute;width:3.744cqw;height:3.744cqw;left:-1.872cqw;top:-3.364cqw;overflow:visible;transform-origin:50% 89.844%}
+#kitten .shade{position:absolute;width:2.38cqw;height:1.45cqw;left:-1.19cqw;top:-.725cqw;border-radius:50%;background:#60453b2e}
+#kitten .tail{transform-origin:78px 104px;animation:kitten-tail 1.2s ease-in-out infinite alternate}
+@keyframes kitten-tail{from{transform:rotate(-14deg)}to{transform:rotate(12deg)}}
+#kitten.happy .smile{opacity:1}
+#kitten.happy .eye{opacity:0}
+#kitten .heart{position:absolute;left:-.9cqw;top:-4.25cqw;width:1.8cqw;height:1.8cqw;fill:#e44966;opacity:0}
+@media(prefers-reduced-motion:reduce){#kitten .tail{animation:none}}

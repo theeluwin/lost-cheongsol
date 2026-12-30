@@ -1,0 +1,79 @@
+points:
+  entrance: [-7.4, -3.25]
+  gullFork: [-7.4, 1.15]
+  gulls: [-11.61, 1.15]
+  boothFork: [-7.4, 5.4]
+  photoBooth: [-10.67, 5.4]
+  upperCorner: [-1.35, 5.4]
+  shortcut: [-1.35, 1.15]
+  coastFork: [-1.35, -3.25]
+  pier: [-1.35, -7.53]
+  seawall: [5.6, -7.53]
+  promenade: [5.6, -3.25]
+  fishFork: [5.6, 1.15]
+  fishCakes: [11.38, 1.15]
+  grill: [5.6, 6.93]
+
+lines:
+  coinAtBooth: "동전이다! 네 컷 찍자!"
+  coinOnRail: "난간 옆에 동전이다!"
+  boatPhoto: "저 배 사진 찍고 싶다!"
+  fare: "한 번 타는 데 얼마지?"
+  seeTicket: "저기 식권! 사진부터 찍자!"
+  ticketByGulls: "갈매기 옆에 내 식권!"
+  gulls: "저 갈매기 좀 봐!"
+  ticketAtBooth: "사진관 쪽에 식권이 있네!"
+  smile: "하나, 둘, 김치!"
+  stamp: "사진 붙이고 꾹!"
+  phone: "내 휴대폰 소리다!"
+  seeStamp: "할인 도장 찾았다!"
+  anotherPhoto: "다른 포즈로 한 장 더!"
+  certify: "저기 인증 도장이다!"
+  shortcut: "약도에 지름길이 있어!"
+  hearPhone: "어? 저기서 벨 소리가!"
+  phoneBelow: "아래쪽에서 벨이 울려!"
+  askDirections: "저 배에서 길 좀 물어볼까?"
+  mainStreet: "큰길 따라가면 되겠네!"
+  coastPhone: "해안 도로에서 벨 소리가!"
+  askCaptain: "실례합니다, 길 좀…"
+  pierPhone: "부두에 내 휴대폰!"
+  map: "약도 왔다! 이쪽이네!"
+  fishCakes: "이 냄새는… 어묵!"
+  fan: "어묵 냄새는 훨훨!"
+  burning: "앗, 고기 탄다!"
+  flip: "지금 뒤집어야지!"
+
+results:
+  noCoin:
+    speech: "풍경도 잘 나왔다!"
+    title: "항구에서 사진을 찍었어요"
+    hint: "네 컷 사진은 동전 한 닢이면 된다던데…"
+  fare:
+    speech: "이걸로는 모자라네…"
+    title: "동전을 들고 선착장에 왔어요"
+    hint: "맞다, 사진 붙일 식권을 깜빡했네!"
+  gulls:
+    speech: "이보게, 새우깡 좀 들겠나?"
+    title: "갈매기랑 놀고 있어요"
+    hint: "회식은 식권이 있어야 할인이랬지?"
+    hintWithTicket: "이런, 식권에 붙일 사진도 안 찍었네!"
+  noStamp:
+    speech: "또 찍어 버렸다!"
+    title: "사진관으로 돌아왔어요"
+    hint: "식권에 도장만 찍으면 할인인데…"
+  boat:
+    speech: "잠깐, 출항이요?"
+    title: "유람선을 타 버렸어요"
+    hint: "약도가 단톡방에 왔었지… 내 휴대폰!"
+  fish:
+    speech: "국물만 한 모금…"
+    title: "어묵 가게에 앉았어요"
+    hint: "부채로 어묵 냄새를 좀 날려야겠어"
+  burnt:
+    speech: "쉘리 벨리! 다 탔어!"
+    title: "고기를 못 뒤집었어요"
+    hint: "고기 뒤집을 집게가 없잖아!"
+  clear:
+    speech: "한 점씩 드세요!"
+    title: "회식 장소 도착!"
+    hint: "오늘은 논문 얘기 금지!"
